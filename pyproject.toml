@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "spark-dynamics-mcp"
+version = "1.0.0"
+description = "Deterministic visual vocabulary for spark, ember, and particle combustion dynamics"
+authors = [
+    {name = "Dal Marsters", email = "dal@lushy.ai"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["fastmcp"]
